@@ -4,5 +4,9 @@ def hello():
 def goodbye():
     print("Goodbye!")
 
+def status():
+    print("Program running")
+
 hello()
 goodbye()
+status()
