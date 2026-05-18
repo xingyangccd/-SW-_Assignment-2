@@ -4,5 +4,9 @@ def hello():
 def goodbye():
     print("Goodbye!")
 
+def welcome():
+    print("Welcome!")
+
 hello()
 goodbye()
+welcome()
